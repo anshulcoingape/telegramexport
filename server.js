@@ -13,7 +13,7 @@ const crypto = require('node:crypto');
 const { TelegramClient } = require('teleproto');
 const { StringSession } = require('teleproto/sessions');
 
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const PORT = Number(process.env.PORT || 3000);
 const CSRF_TOKEN = crypto.randomBytes(32).toString('hex');
 const PROJECT_DIR = path.resolve(__dirname);
